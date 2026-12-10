@@ -106,7 +106,32 @@ Once you have filled out the template, you can type the de-identified sections i
 Example prompt:
 > Turn the following de-identified shift note into a bulleted handoff summary. Use sections: Overview, Events, Pending items. Plain English, under 200 words, no medical advice:
 >
-> [paste template contents here, with names and room numbers removed]
+> Date: 10/04/2026      Shift: Evening
+> Unit: Rehab
+>
+> PATIENT
+> General description: Adult patient, post-op day 2 from knee replacement
+>
+> PLAN FOR THE SHIFT
+> Evening medication pass, assist with bathroom visits, monitor pain
+>
+> WHAT HAPPENED
+> 1. Evening medication pass completed without issues.
+> 2. Patient fell in the bathroom during the medication pass.
+>    Provider notified; stat CT ordered; no injury on initial check.
+> 3. Adult child visitor at bedside. Pain controlled with acetaminophen.
+>
+> MEDICATIONS GIVEN OR NOTED
+> Scheduled acetaminophen given. Patient refused nothing.
+>
+> CONCERNS OR CHANGES TO REPORT
+> Fall during evening pass — CT ordered, results pending.
+>
+> PENDING FOR NEXT SHIFT
+> Follow-up imaging results. Monitor dizziness before walking.
+>
+> FAMILY OR VISITOR NOTES
+> Adult child at bedside, updated on plan.
 
 ## Printing and storage tips
 

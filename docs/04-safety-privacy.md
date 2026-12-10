@@ -54,6 +54,19 @@ If you accidentally paste real patient information into an AI tool:
 
 Prompt reporting protects patients and protects you.
 
+## Your five-minute safety checklist
+
+Before you use AI for any shift note, run through this quick checklist:
+
+1. [ ] I have checked with my nurse manager or compliance office that AI-assisted drafting is allowed at my facility.
+2. [ ] I removed all patient names, room numbers, birth dates, and exact dates from my notes.
+3. [ ] I am not asking AI to diagnose, interpret labs, calculate doses, or predict outcomes.
+4. [ ] I reviewed every line of AI output against my own handwritten notes.
+5. [ ] I charted the final version myself in our facility's official system.
+6. [ ] I did not save real patient text in the AI chat, and I closed the chat when done.
+
+If you can't check every box, pause and finish the checklist before you continue. Two minutes of caution protects your patients and your license.
+
 ## Who wrote this
 
 This manual was prepared by Asdale Dynamics, LLC, an Indiana limited liability company founded by Dylan Asdale, a registered nurse turned AI author. Dylan writes beginner-friendly AI guides and books that explain technology "like a friend would": plain English, step by step, never condescending. His book The Massive AI Manual and hub site dylanasdale.github.io are part of the same mission.

@@ -37,7 +37,7 @@ pytest
 ## Verification results
 
 - `pytest`: 28 passed, 0 failed (run 2026-12-10)
-- Docs: 4 guides, 3,481 words total (requirement: 3+ docs, 3000+ words)
+- Docs: 4 guides, 3,808 words total (requirement: 3+ docs, 3000+ words)
 - All internal markdown and HTML links resolve to existing files
 - README has a Usage section with copy-paste commands
 - README credits Asdale Dynamics, LLC

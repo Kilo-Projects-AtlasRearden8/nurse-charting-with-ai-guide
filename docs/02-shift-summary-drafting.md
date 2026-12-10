@@ -49,7 +49,12 @@ The prompts below use de-identified placeholders. Copy the structure, fill in yo
 > I am a nurse organizing rough shift notes into charting topics before I enter them into our electronic health record. Please group the following de-identified notes into these categories: Medications, Mobility, Diet and fluids, Skin and wounds, Family and visitors, Concerns for next shift. Use bullet points. Do not add facts that are not in the notes. Do not give medical advice.
 >
 > Rough notes:
-> [paste your de-identified rough notes here]
+> - Adult patient, post-op day 1 from hip replacement
+> - Morning medication pass completed, patient took all scheduled pills
+> - Walked 200 feet with a walker during physical therapy
+> - Ate most of breakfast and lunch
+> - No falls or injuries this shift
+> - Family member visited in the afternoon
 
 ## How to use the AI output
 

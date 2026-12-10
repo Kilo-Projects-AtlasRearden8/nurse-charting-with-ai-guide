@@ -6,17 +6,19 @@ Prepared by **Asdale Dynamics, LLC**, an Indiana LLC founded by registered nurse
 
 ## What this is
 
-After a long shift, charting from memory is hard. Details fade, charting eats unpaid time, and important events get missed. This manual shows nurses how to:
+After a long shift, charting from memory is hard. Details fade, charting eats unpaid time, and important events get missed. This manual shows nurses how to draft shift notes with AI while protecting patient privacy:
 
-- Remove patient-identifying details before anything touches an AI tool (de-identification)
+- De-identify your notes first — remove names, room numbers, birth dates, and anything that could identify a patient
 - Draft shift summaries and handoff notes with safe, copy-and-paste AI prompts
 - Use a printable shift note template so nothing relies on memory afterward
 - Follow facility policy and treat AI as education only, never medical advice
 
+Think of this as a friendly, step-by-step guide written by a nurse for nurses. No jargon, no condescension, just practical help you can use on your next shift.
+
 ## Contents
 
 - `idea.md` — project idea and build decision (quality gate step 0)
-- `docs/01-de-identification.md` — removing patient details before AI
+- `docs/01-de-identification.md` — removing patient details before AI, with safe vs. unsafe examples
 - `docs/02-shift-summary-drafting.md` — drafting shift summaries with AI
 - `docs/03-printable-template.md` — printable shift note template
 - `docs/04-safety-privacy.md` — education-only promise, facility policy, privacy
@@ -29,14 +31,11 @@ After a long shift, charting from memory is hard. Details fade, charting eats un
 Open the static site in any browser — no install, no internet needed:
 
 ```bash
-# 1. Open the site homepage
+# Open the site homepage (macOS)
 open site/index.html
 
-# 2. Or, on Linux
+# Open the site homepage (Linux)
 xdg-open site/index.html
-
-# 3. Or, on macOS
-open site/index.html
 ```
 
 Read the Markdown source guides directly:
@@ -45,33 +44,32 @@ Read the Markdown source guides directly:
 # List the docs
 ls docs/
 
-# Read a guide (macOS)
+# Open a guide (macOS)
 open docs/01-de-identification.md
 
-# Read a guide (Linux)
+# Open a guide (Linux)
 xdg-open docs/01-de-identification.md
 ```
 
 Run the automated tests offline:
 
 ```bash
-# Install test dependencies (Python standard library only; pytest is the runner)
+# Install the test runner
 pip install pytest
 
 # Run all tests
 pytest
 
-# Or run with verbose output
+# Run with verbose output
 pytest -v
 ```
 
 Print the template:
 
 ```bash
-# Open the template guide and print from your browser or PDF viewer
-open docs/03-printable-template.md
-# then File > Print, or use the HTML version:
+# Open the printable template and print from your browser
 open site/printable-template.html
+# Then choose File > Print, or save as PDF.
 ```
 
 ## Who this is for
@@ -80,10 +78,10 @@ Registered nurses, LPNs, and nursing assistants in long-term care, skilled nursi
 
 ## Important
 
-This manual is education only. It is not medical advice and not a substitute for your clinical judgment or your facility&rsquo;s documentation and privacy policies. Never paste patient names, room numbers, birth dates, or other identifying details into an AI tool. When this manual and your facility policy disagree, follow your facility policy.
+This manual is education only. It is not medical advice and not a substitute for your clinical judgment or your facility's documentation and privacy policies. Never paste patient names, room numbers, birth dates, or other identifying details into an AI tool. When this manual and your facility policy disagree, follow your facility policy.
 
 ## Credit
 
-This manual was prepared by Asdale Dynamics, LLC, an Indiana limited liability company founded by Dylan Asdale, a registered nurse turned AI author. Dylan writes beginner-friendly AI guides that explain technology &ldquo;like a friend would&rdquo;: plain English, step by step, never condescending. His book _The Massive AI Manual_ and hub site dylanasdale.github.io are part of the same mission.
+This manual was prepared by Asdale Dynamics, LLC, an Indiana limited liability company founded by Dylan Asdale, a registered nurse turned AI author. Dylan writes beginner-friendly AI guides that explain technology "like a friend would": plain English, step by step, never condescending. His book _The Massive AI Manual_ and hub site dylanasdale.github.io are part of the same mission.
 
 Copyright (c) 2026 Asdale Dynamics, LLC. Released under the MIT License.
