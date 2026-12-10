@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. De-identification &middot; Charting Shift Notes with AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="site-header">
+<a href="index.html" class="brand">Asdale Dynamics</a>
+<div class="tagline">Beginner-friendly AI education &middot; Copyright (c) 2026 Asdale Dynamics, LLC</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="de-identification.html">1. De-identification</a></li>
+<li><a href="shift-summary-drafting.html">2. Shift summaries</a></li>
+<li><a href="printable-template.html">3. Printable template</a></li>
+<li><a href="safety-privacy.html">4. Safety &amp; privacy</a></li>
+</ul>
+</nav>
+
+<h1>De-identification: Removing Patient Details Before You Use AI</h1>
+<p><a href="../docs/01-de-identification.md" class="small">Read the source Markdown &rarr;</a></p>
+
+<h2>Why this matters</h2>
+<p>As a nurse, you spend your shift observing patients, giving medications, and recording what happens. At the end of the shift you write your notes. It is tempting to copy those details straight into an AI tool and ask it to polish your writing. Do not do that with real patient information.</p>
+<p>Public AI tools are not private filing cabinets. Anything you paste into a public chatbot could be stored, reviewed by the tool&rsquo;s makers, or used to train future models. If that text contains a patient&rsquo;s name, room number, diagnosis, or date of birth, you may have just shared protected health information with a company that is not part of your care team.</p>
+<p>This guide shows you how to de-identify your shift notes before they ever touch an AI tool. De-identification means removing or changing details that could identify a specific person. Once the details are gone, the remaining text is safe enough to draft with AI.</p>
+<div class="callout">
+<p><strong>Education only.</strong> This is not legal advice, and it does not replace your facility&rsquo;s HIPAA policies. Always follow your employer&rsquo;s rules first.</p>
+</div>
+
+<h2>What counts as patient-identifying information</h2>
+<p>Before you paste anything into AI, scan your notes for these details and remove or replace them:</p>
+<ol>
+<li><strong>Names</strong> &mdash; the patient&rsquo;s full name, first name, last name, nickname, or initials. Also remove names of family members, friends, or visitors mentioned in the note.</li>
+<li><strong>Dates of birth</strong> &mdash; full dates of birth, ages combined with other details, or admission dates that could narrow down a person.</li>
+<li><strong>Room and bed numbers</strong> &mdash; room 312, bed B, wing 2. A room number plus a shift time can identify a patient on a small unit.</li>
+<li><strong>Phone numbers, addresses, and email addresses</strong> &mdash; home addresses, work addresses, or contact numbers.</li>
+<li><strong>Social Security numbers and medical record numbers</strong> &mdash; MRNs, account numbers, or insurance IDs.</li>
+<li><strong>Specific dates and times of events</strong> &mdash; &ldquo;fell at 2:15 p.m. on October 4&rdquo; can identify a patient when combined with unit and shift. Use relative timing instead: &ldquo;fell during the afternoon medication pass.&rdquo;</li>
+<li><strong>Rare or unique conditions and injuries</strong> &mdash; an unusual diagnosis, a specific surgery date, or a rare allergy can identify someone even without a name, especially on a small unit. Generalize where possible: &ldquo;post-op abdominal surgery&rdquo; instead of &ldquo;laparoscopic cholecystectomy on October 3.&rdquo;</li>
+<li><strong>Device and equipment details</strong> &mdash; specific ventilator settings, pump IDs, or wound vac serial numbers tied to one patient.</li>
+<li><strong>Photos and scans</strong> &mdash; never upload photos of patients, wristbands, labels, or printed charts to an AI tool.</li>
+</ol>
+
+<h2>Safe vs. unsafe examples</h2>
+<p>Here is the same shift event written two ways.</p>
+
+<h3>Unsafe &mdash; do not paste into AI</h3>
+<pre>Mrs. Eleanor Whitaker, room 412, DOB 03/14/1952, fell in the bathroom at 8:40 p.m. on 10/04/2026. She weighs 152 lbs and is post-op day 2 from a total knee replacement. Dr. Patel ordered a stat CT scan. Her son Marcus Whitaker was at the bedside. MRI scheduled for tomorrow at 9 a.m. in radiology.</pre>
+<p>Why this is unsafe: full name, room number, date of birth, exact date and time of the fall, specific surgery, ordering physician&rsquo;s name, family member&rsquo;s name, and a future appointment. Any one of these details could identify the patient; together they make identification trivial.</p>
+
+<h3>Safe &mdash; de-identified version</h3>
+<pre>Elderly patient, post-op day 2 from knee replacement, fell in the bathroom during the evening medication pass. Provider ordered a stat CT scan. Adult child was at the bedside. Follow-up imaging scheduled for the next morning.</pre>
+<p>Why this is safer: no name, room number, date of birth, exact date, physician name, or family member name. The clinical facts remain, but no single detail points to a specific person.</p>
+
+<h3>Another unsafe example</h3>
+<pre>Mr. Darnell Lewis in room 208 refused his 6 a.m. lisinopril 10 mg today. He said it makes him dizzy. I notified Dr. Okafor and documented the refusal in the MAR.</pre>
+
+<h3>Safe de-identified version</h3>
+<pre>Patient refused the morning ACE inhibitor dose during the 6 a.m. medication pass, reporting dizziness. Provider notified and refusal documented in the medication record.</pre>
+
+<h2>How to de-identify your notes before using AI</h2>
+<p>Follow these steps every time:</p>
+<ol>
+<li><strong>Write your rough notes during or right after the shift.</strong> Use whatever is convenient &mdash; paper, a phone note, or a scratch document. Do not worry about polished wording yet.</li>
+<li><strong>Copy your rough notes into a local document, not into AI.</strong> Open a plain text file or word processor on your own computer or device.</li>
+<li><strong>Scan for identifiers.</strong> Read through line by line and mark every name, date, room number, and unique detail.</li>
+<li><strong>Replace or remove each identifier.</strong> Use the replacements in the table below.</li>
+<li><strong>Re-read the de-identified version.</strong> Ask yourself: if someone who works on this unit read this, could they figure out which patient it is? If yes, remove more detail.</li>
+<li><strong>Only now paste the de-identified text into AI.</strong> Use it for drafting, rewording, or organizing &mdash; never for clinical decisions.</li>
+</ol>
+
+<table>
+<thead>
+<tr><th>Instead of</th><th>Write</th></tr>
+</thead>
+<tbody>
+<tr><td>Patient&rsquo;s name</td><td>&ldquo;the patient&rdquo; or &ldquo;Patient A&rdquo;</td></tr>
+<tr><td>Room and bed number</td><td>&ldquo;the patient on the unit&rdquo; or omit</td></tr>
+<tr><td>Date of birth</td><td>&ldquo;elderly patient,&rdquo; &ldquo;adult patient,&rdquo; or &ldquo;pediatric patient&rdquo;</td></tr>
+<tr><td>Exact date and time</td><td>&ldquo;during the morning shift,&rdquo; &ldquo;overnight,&rdquo; or &ldquo;this shift&rdquo;</td></tr>
+<tr><td>Doctor&rsquo;s name</td><td>&ldquo;the provider&rdquo; or &ldquo;the ordering provider&rdquo;</td></tr>
+<tr><td>Family member&rsquo;s name</td><td>&ldquo;family member,&rdquo; &ldquo;visitor,&rdquo; or omit</td></tr>
+<tr><td>Specific rare diagnosis</td><td>General category, such as &ldquo;post-op orthopedic patient&rdquo;</td></tr>
+<tr><td>Medical record number</td><td>Omit entirely</td></tr>
+</tbody>
+</table>
+
+<h2>What to keep and what to lose</h2>
+<p><strong>Keep:</strong> clinical observations, tasks completed, responses to care, general timeframes (morning shift, overnight), and your own actions as the nurse.</p>
+<p><strong>Lose:</strong> names, room numbers, dates of birth, exact dates, provider names, family names, and any detail rare enough to single out one patient on your unit.</p>
+
+<h2>A quick sanity check</h2>
+<p>Before you hit send in an AI chat, read your de-identified note out loud and ask:</p>
+<ul>
+<li>Did I include any names &mdash; patient, family, or staff?</li>
+<li>Did I include a room number or bed number?</li>
+<li>Did I include a date of birth, admission date, or exact event date?</li>
+<li>Could someone on my unit tell who this is from the details left?</li>
+</ul>
+<p>If the answer to any of these is yes, edit again before pasting.</p>
+
+<h2>Remember</h2>
+<p>De-identification protects patients and protects you. It takes two extra minutes, and it is the difference between using AI safely and accidentally sharing private health information with a public tool. When in doubt, leave the detail out. You can always add the specifics back into your facility&rsquo;s official charting system yourself &mdash; never let AI handle the real patient record.</p>
+<div class="callout">
+<p><strong>Education only.</strong> This guide is not medical advice and not a substitute for your facility&rsquo;s privacy and documentation policies. When this guide and your facility policy disagree, follow your facility policy.</p>
+</div>
+
+<footer>
+<p>Asdale Dynamics, LLC &middot; Beginner-friendly AI education</p>
+<p><a href="index.html">Return to home</a> &middot; <a href="../docs/01-de-identification.md">Read source Markdown</a></p>
+<p class="small">&copy; 2026 Asdale Dynamics, LLC. Released under the MIT License.</p>
+</footer>
+</div>
+</body>
+</html>

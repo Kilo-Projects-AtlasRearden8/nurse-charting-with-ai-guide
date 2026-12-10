@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Drafting Shift Summaries with AI &middot; Charting Shift Notes with AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="site-header">
+<a href="index.html" class="brand">Asdale Dynamics</a>
+<div class="tagline">Beginner-friendly AI education &middot; Copyright (c) 2026 Asdale Dynamics, LLC</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="de-identification.html">1. De-identification</a></li>
+<li><a href="shift-summary-drafting.html">2. Shift summaries</a></li>
+<li><a href="printable-template.html">3. Printable template</a></li>
+<li><a href="safety-privacy.html">4. Safety &amp; privacy</a></li>
+</ul>
+</nav>
+
+<h1>Drafting Shift Summaries with AI</h1>
+<p><a href="../docs/02-shift-summary-drafting.md" class="small">Read the source Markdown &rarr;</a></p>
+
+<h2>What a shift summary is for</h2>
+<p>A shift summary is a short, plain-language recap of what happened during your shift. It helps the oncoming nurse know what to expect, gives families a clear picture of how the day went, and gives you a clean record to work from when you chart in your facility&rsquo;s official system.</p>
+<p>AI can help you turn rough, de-identified notes into a clear summary. It cannot make clinical decisions, it cannot chart for you, and it cannot replace your judgment. Think of AI as a drafting assistant that cleans up your wording &mdash; you remain the nurse responsible for the record.</p>
+<div class="callout">
+<p><strong>Education only.</strong> This is not medical advice. Always follow your facility&rsquo;s documentation policies, and never paste patient names or identifying details into an AI tool.</p>
+</div>
+
+<h2>Before you open AI</h2>
+<ol>
+<li><strong>Finish your clinical work first.</strong> AI drafts what already happened; it does not observe patients for you.</li>
+<li><strong>De-identify your notes.</strong> Remove patient names, room numbers, dates of birth, exact dates, and provider names. See the de-identification guide (de-identification.html).</li>
+<li><strong>Know what you want to communicate.</strong> A good shift summary answers: Who is the patient in general terms? What was the plan for the shift? What actually happened? Are there pending tasks or concerns for the next shift?</li>
+</ol>
+
+<h2>Safe prompt examples</h2>
+<p>The prompts below use de-identified placeholders. Copy the structure, fill in your own de-identified details, and never paste real patient data.</p>
+
+<h3>Prompt 1: End-of-shift summary for the handoff</h3>
+<pre>I am a nurse drafting a de-identified end-of-shift summary for a handoff. Please rewrite the following rough notes into a clear, professional, bulleted shift summary. Use plain English. Do not add any medical advice, diagnoses, or treatment recommendations. Do not invent any facts. If something is unclear, mark it with [unclear].
+
+Rough notes:
+- Patient on the unit, post-op day 2 from knee replacement
+- Evening medication pass completed without issues
+- Patient fell in the bathroom during the evening medication pass; stat CT ordered by provider; no injury found on initial assessment
+- Adult child visitor at the bedside
+- Follow-up imaging scheduled for next morning
+- Pain controlled with scheduled acetaminophen
+
+Keep the summary under 200 words. Use these sections: Overview, Events, Pending items. Do not include patient names, room numbers, or dates.</pre>
+
+<h3>Prompt 2: Family update draft</h3>
+<pre>I am a nurse writing a short, warm update for a patient&rsquo;s family member about today&rsquo;s shift. Please rewrite the following de-identified notes into a short paragraph in plain, friendly English. Avoid medical jargon. Do not promise outcomes. Do not give medical advice.
+
+Rough notes:
+- Patient tolerated physical therapy today, walked 100 feet with a walker and standby assist
+- Ate about half of lunch and dinner
+- Slept well overnight
+- One episode of mild dizziness after standing, resolved after sitting for 10 minutes; provider notified
+
+Keep it under 120 words. End with an invitation to call the unit with questions. Do not include patient names or room numbers.</pre>
+
+<h3>Prompt 3: Organizing rough notes into charting topics</h3>
+<pre>I am a nurse organizing rough shift notes into charting topics before I enter them into our electronic health record. Please group the following de-identified notes into these categories: Medications, Mobility, Diet and fluids, Skin and wounds, Family and visitors, Concerns for next shift. Use bullet points. Do not add facts that are not in the notes. Do not give medical advice.
+
+Rough notes:
+[paste your de-identified rough notes here]</pre>
+
+<h2>How to use the AI output</h2>
+<p>AI output is a first draft, not a final chart entry. Do these things with every result:</p>
+<ol>
+<li><strong>Read it carefully.</strong> Check that every fact came from your notes and nothing was invented. AI can hallucinate details, times, and medication names.</li>
+<li><strong>Compare against your original notes.</strong> If the AI added a symptom, medication, or event you did not write, delete it.</li>
+<li><strong>Re-de-identify if needed.</strong> Make sure the output contains no patient names, room numbers, or dates of birth.</li>
+<li><strong>Chart the final version yourself.</strong> Copy the cleaned-up facts into your facility&rsquo;s official charting system. Do not copy-paste AI output directly into the legal medical record without reviewing it first.</li>
+<li><strong>Save or delete the AI chat.</strong> If your facility allows it, keep a copy of your draft for your own reference. Otherwise, close the chat and do not save patient-related text in the AI tool.</li>
+</ol>
+
+<h2>What never to ask AI to do</h2>
+<ul>
+<li>Do not ask AI to diagnose a patient, interpret lab results, or suggest a treatment.</li>
+<li>Do not ask AI to write a full chart note from scratch with no input from you.</li>
+<li>Do not ask AI to calculate medication doses.</li>
+<li>Do not ask AI to predict whether a patient will improve or decline.</li>
+<li>Do not paste real patient names, MRNs, or birth dates into any prompt.</li>
+</ul>
+
+<h2>A sample de-identified shift summary</h2>
+<p>Here is what a finished summary might look like. It contains no identifying information.</p>
+<div class="template-box">
+<pre><strong>Shift summary &mdash; evening shift</strong>
+
+<b>Overview:</b> Adult patient, post-op day 2 from knee replacement, stable.
+
+<b>Events:</b> Evening medication pass completed without issues. Patient fell in the bathroom during the evening medication pass. Provider was notified and ordered a stat CT scan; initial assessment showed no injury. Adult child visitor at the bedside. Pain controlled with scheduled acetaminophen. Follow-up imaging scheduled for the next morning.
+
+<b>Pending items:</b> Follow-up imaging results. Monitor for pain or dizziness before ambulation.</pre>
+</div>
+<p>Notice the tone: factual, brief, and free of names, dates, and room numbers.</p>
+
+<h2>Remember</h2>
+<p>AI helps you write. You do the nursing. Review every word, protect patient privacy, and follow your facility&rsquo;s policies. This guide is education only, not medical advice.</p>
+
+<footer>
+<p>Asdale Dynamics, LLC &middot; Beginner-friendly AI education</p>
+<p><a href="index.html">Return to home</a> &middot; <a href="../docs/02-shift-summary-drafting.md">Read source Markdown</a></p>
+<p class="small">&copy; 2026 Asdale Dynamics, LLC. Released under the MIT License.</p>
+</footer>
+</div>
+</body>
+</html>
