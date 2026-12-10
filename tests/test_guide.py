@@ -154,7 +154,7 @@ class TestLicense:
 class TestNoSecretsAcrossProject:
     def test_no_api_key_like_strings(self):
         for path in ROOT.rglob("*"):
-            if path.is_dir() or path.name == ".git":
+            if path.is_dir() or ".git" in path.parts:
                 continue
             if ".pytest_cache" in path.parts or "__pycache__" in path.parts:
                 continue
